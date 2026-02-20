@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>น้ำตกโกรกอีดก</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Prompt', sans-serif;
+}
+
+body{
+    background:#9ecbb8;
+    text-align:center;
+}
+
+
+.header{
+    background:#2faa7a;
+    color:white;
+    padding:18px;
+    font-size:28px;
+    font-weight:600;
+    width:80%;
+    margin:30px auto;
+    border-radius:20px;
+}
+
+
+.image-box{
+    margin:20px auto;
+}
+
+.image-box img{
+    width:600px;
+    max-width:90%;
+    border-radius:30px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+.description{
+    background:#e6e6e6;
+    width:75%;
+    margin:20px auto;
+    padding:15px 20px;
+    border-radius:20px;
+    font-size:15px;
+    text-align:left;
+}
+
+
+.btn{
+    margin-top:15px;
+    padding:10px 25px;
+    background:#f57c73;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#e45f56;
+}
+</style>
+</head>
+
+<body>
+
+    <a href="javascript:history.back()" class="back-btn">⬅ กลับ</a>
+
+<div class="header">
+    น้ำตกโกรกอีดก
+</div>
+
+<div class="image-box">
+  
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Waterfall_forest.jpg" alt="น้ำตกโกรกอีดก">
+</div>
+
+<div class="description">
+    <strong>ข้อมูลเกี่ยวกับ :</strong> น้ำตกโกรกอีดก เป็นน้ำตกที่มีชื่อเสียงและได้ชื่อว่าเป็นน้ำตกที่สูงที่สุดในภาคกลางของประเทศไทย 
+    ตั้งอยู่ในเขตอำเภอมวกเหล็ก จังหวัดสระบุรี ใกล้กับอุทยานแห่งชาติเขาใหญ่ 
+    เป็นสถานที่ยอดนิยมสำหรับนักท่องเที่ยวสายลุยและผู้ที่ชื่นชอบการเดินป่าศึกษาธรรมชาติ
+</div>
+
+<button class="btn" onclick="visitWebsite()">
+    เยี่ยมชมเว็บไซต์
+</button>
+
+<script>
+function visitWebsite(){
+    window.open("https://www.google.com/search?q=น้ำตกโกรกอีดก", "_blank");
+}
+</script>
+
+</body>
+</html>
